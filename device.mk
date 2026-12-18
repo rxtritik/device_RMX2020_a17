@@ -70,10 +70,6 @@ TARGRT_SCREEN_HIGHT := 1280
 PRODUCT_PACKAGES += \
     Aperture
 
-# Configstore
-PRODUCT_PACKAGES += \
-    disable_configstore
-
 # Display
 PRODUCT_PACKAGES += \
     android.hardware.graphics.composer@2.1-resources \
