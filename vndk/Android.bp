@@ -33,7 +33,7 @@ cc_prebuilt_library_shared {
     },
     target: {
         android_arm: {
-            srcs: ["android.hardware.common-V2-ndk_platform.so"],
+            srcs: ["android.hardware.graphics.common-V2-ndk_platform.so"],
         },
     },
     compile_multilib: "32",
